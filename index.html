@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Твой Путь: ОГЭ и Поступление</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Твой Путь: ОГЭ и Поступление</h1>
+            <nav>
+                <ul>
+                    <li><a href="#oge-info">ОГЭ</a></li>
+                    <li><a href="#admission-info">Поступление</a></li>
+                    <li><a href="#interactive">Интерактив</a></li>
+                    <li><a href="#support">Поддержка</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <section id="hero">
+            <h2>Добро пожаловать, девятиклассник!</h2>
+            <p>Вся необходимая информация для успешной сдачи ОГЭ и выбора будущего пути после 9 класса!</p>
+            <a href="#oge-info" class="btn-hero">Начать подготовку</a>
+        </section>
+
+        <section id="oge-info">
+            <h2>ОГЭ: Всё, что нужно знать</h2>
+            
+            <div class="section-content">
+                <h3>1. Информация по всем предметам</h3>
+                <p>Изучи структуру, расписание и критерии оценивания экзаменов.</p>
+                
+                <div class="subject-card">
+                    <h4>Русский язык</h4>
+                    <p><strong>Расписание:</strong> [Укажите дату ОГЭ по русскому языку]</p>
+                    <p><strong>Структура:</strong> 7 заданий с кратким ответом, 2 задания с развернутым ответом (изложение), 8-9 задания с развернутым ответом (сочинение).</p>
+                    <p><strong>Критерии:</strong> <a href="https://fipi.ru/ege/demo-versii-kodifikatory" target="_blank">См. демоверсию и кодификатор ОГЭ на ФИПИ</a></p>
+                </div>
+                
+                <div class="subject-card">
+                    <h4>Математика (Алгебра и Геометрия)</h4>
+                    <p><strong>Расписание:</strong> [Укажите дату ОГЭ по математике]</p>
+                    <p><strong>Структура:</strong> 19 заданий с кратким ответом, 6 заданий с развернутым ответом.</p>
+                    <p><strong>Критерии:</strong> <a href="https://fipi.ru/ege/demo-versii-kodifikatory" target="_blank">См. демоверсию и кодификатор ОГЭ на ФИПИ</a></p>
+                </div>
+
+                <!-- Добавьте карточки для других предметов по аналогии -->
+<div class="subject-card">
+                    <h4>Обществознание</h4>
+                    <p><strong>Расписание:</strong> [Дата]</p>
+                    <p><strong>Структура:</strong> 20 заданий с кратким ответом, 12 заданий с развернутым ответом.</p>
+                    <p><strong>Критерии:</strong> <a href="https://fipi.ru/ege/demo-versii-kodifikatory" target="_blank">См. демоверсию и кодификатор ОГЭ на ФИПИ</a></p>
+                </div>
+                <div class="subject-card">
+                    <h4>Английский язык</h4>
+                    <p><strong>Расписание:</strong> [Дата]</p>
+                    <p><strong>Структура:</strong> 5 разделов: Аудирование, Чтение, Грамматика и лексика, Письмо, Говорение.</p>
+                    <p><strong>Критерии:</strong> <a href="https://fipi.ru/ege/demo-versii-kodifikatory" target="_blank">См. демоверсию и кодификатор ОГЭ на ФИПИ</a></p>
+                </div>
+            </div>
+
+            <div class="section-content">
+                <h3>2. Материалы для подготовки</h3>
+                <ul>
+                    <li><a href="https://fipi.ru/ege/demo-versii-kodifikatory" target="_blank">Демоверсии ОГЭ 2025-2026</a></li>
+                    <li><a href="https://reunion-school.ru/oge-shpagalki/" target="_blank">"Шпаргалки" по основным формулам и правилам</a> (для тренировки)</li>
+                    <li><a href="https://revero.ru/oge/" target="_blank">Онлайн-тренажер ОГЭ от Реверo</a></li>
+                    <li><a href="https://oge.sdamgia.ru/" target="_blank">Открытый банк заданий ОГЭ ФИПИ</a></li>
+                    <li>Видеоуроки: <a href="https://www.youtube.com/playlist?list=PL..." target="_blank">Математика</a>, <a href="https://www.youtube.com/playlist?list=PL..." target="_blank">Русский</a>, ... (ссылки на проверенные каналы)</li>
+                </ul>
+            </div>
+
+            <div class="section-content">
+                <h3>3. Калькулятор баллов ОГЭ</h3>
+                <p>Введите первичные баллы, чтобы узнать примерную оценку по 5-балльной шкале.</p>
+                
+                <div class="calculator-item">
+                    <h4>Русский язык</h4>
+                    <label for="russian-score">Первичные баллы:</label>
+                    <input type="number" id="russian-score" min="0" max="49" value="0">
+                    <button onclick="calculateOgeScore('russian')">Рассчитать</button>
+                    <p>Примерная оценка: <strong id="russian-grade">--</strong></p>
+                </div>
+
+                <div class="calculator-item">
+                    <h4>Математика</h4>
+                    <label for="math-score">Первичные баллы:</label>
+                    <input type="number" id="math-score" min="0" max="31" value="0">
+                    <button onclick="calculateOgeScore('math')">Рассчитать</button>
+                    <p>Примерная оценка: <strong id="math-grade">--</strong></p>
+                </div>
+                
+                <!-- Добавьте калькуляторы для других предметов -->
+                <div class="calculator-item">
+                    <h4>Обществознание</h4>
+                    <label for="society-score">Первичные баллы:</label>
+                    <input type="number" id="society-score" min="0" max="37" value="0"> <!-- Примерное количество -->
+                    <button onclick="calculateOgeScore('society')">Рассчитать</button>
+                    <p>Примерная оценка: <strong id="society-grade">--</strong></p>
+                </div>
+            </div>
+        </section>
+
+        <section id="admission-info">
+            <h2>Куда после 9 класса?</h2>
+            
+            <div class="section-content">
+<h3>1. Поступление в колледжи</h3>
+                <label for="city-filter">Выберите город:</label>
+                <select id="city-filter" onchange="filterColleges()">
+                    <option value="">Все города</option>
+                    <!-- Опции добавятся через JS -->
+                </select>
+                <div id="college-list">
+                    <!-- Сюда будут добавляться колледжи -->
+                    <p>Список колледжей будет загружен...</p>
+                </div>
+            </div>
+
+            <div class="section-content">
+                <h3>2. Поступление в 10 класс</h3>
+                <ul>
+                    <li><strong>Профили обучения:</strong></li>
+                    <ul>
+                        <li><strong>Физико-математический:</strong> Углубленное изучение физики, математики, информатики.</li>
+                        <li><strong>Химико-биологический:</strong> Углубленное изучение химии, биологии.</li>
+                        <li><strong>Социально-гуманитарный:</strong> Углубленное изучение истории, обществознания, литературы, иностранного языка.</li>
+                        <li><strong>Технологический:</strong> Углубленное изучение информатики, профильных технологий.</li>
+                        <li><strong>Универсальный:</strong> Общеобразовательная программа с возможностью выбора элективных курсов.</li>
+                    </ul>
+                    <li><strong>Требования к поступлению:</strong></li>
+                    <ul>
+                        <li>Средний балл аттестата (обычно от 3.5-4.0).</li>
+                        <li>Результаты ОГЭ по профильным предметам (уточняйте в выбранной школе).</li>
+                        <li>Возможно, собеседование или конкурс портфолио.</li>
+                    </ul>
+                    <li><strong>Как выбрать профиль:</strong></li>
+                    <ul>
+                        <li>Определите свои интересы и склонности.</li>
+                        <li>Подумайте, какие предметы вам даются легче и интереснее.</li>
+                        <li>Изучите программы старших классов в школах вашего города.</li>
+                    </ul>
+                </ul>
+            </div>
+        </section>
+
+        <section id="interactive">
+            <h2>Интерактивные помощники</h2>
+            
+            <div class="section-content">
+                <h3>1. Чек-листы подготовки к экзаменам</h3>
+                <div id="checklist-container">
+                    <h4>Чек-лист: Подготовка к ОГЭ по математике</h4>
+                    <label><input type="checkbox" id="math-alg-ch"> Изучить все темы Алгебры</label><br>
+                    <label><input type="checkbox" id="math-test1-ch"> Прорешать типовые задания части 1</label><br>
+                    <label><input type="checkbox" id="math-geom-ch"> Освоить задания по Геометрии</label><br>
+                    <label><input type="checkbox" id="math-test2-ch"> Прорешать задания части 2 (с развернутым ответом)</label><br>
+                    <label><input type="checkbox" id="math-demover-ch"> Изучить демоверсию по математике</label><br>
+
+                    <h4>Чек-лист: Подготовка к ОГЭ по русскому языку</h4>
+                    <label><input type="checkbox" id="rus-dict-ch"> Повторить основные правила орфографии и пунктуации</label><br>
+                    <label><input type="checkbox" id="rus-essay-ch"> Научиться писать сочинение по заданному тексту</label><br>
+                    <label><input type="checkbox" id="rus-grammar-ch"> Систематизировать знания по грамматике</label><br>
+                    <label><input type="checkbox" id="rus-demover-ch"> Изучить демоверсию по русскому языку</label><br>
+                    <!-- Добавьте чек-листы для других предметов -->
+</div>
+            </div>
+
+            <div class="section-content">
+                <h3>2. Календарь важных дат</h3>
+                <div id="calendar-display">
+                    <p><strong>Декабрь 2025:</strong> Итоговое сочинение (для тех, кто поступает в 10 класс, если требуется).</p>
+                    <p><strong>Январь 2026:</strong> Утверждение расписания ОГЭ.</p>
+                    <p><strong>Февраль 2026:</strong> Публикация демоверсий, кодификаторов, спецификаций.</p>
+                    <p><strong>Март 2026:</strong> Подача заявлений на участие в ОГЭ.</p>
+                    <p><strong>Апрель 2026:</strong> Окончание приема заявлений на ОГЭ.</p>
+                    <p><strong>Май-Июнь 2026:</strong> Основной период проведения ОГЭ.</p>
+                    <p><strong>Июль 2026:</strong> Резервные дни проведения ОГЭ.</p>
+                    <p><strong>Июль 2026:</strong> Завершение приемной кампании в колледжи (окончательные сроки уточняйте).</p>
+                    <p><strong>Август 2026:</strong> Начало приема документов в 10 класс (если не началось раньше).</p>
+                    <p><em>Даты могут меняться, следите за официальной информацией!</em></p>
+                </div>
+            </div>
+
+            <div class="section-content">
+                <h3>3. Калькулятор перевода баллов (общий)</h3>
+                <p>Введите первичные баллы, чтобы узнать примерную оценку.</p>
+                <div id="grade-converter">
+                    <label for="primary-score">Первичные баллы:</label>
+                    <input type="number" id="primary-score" min="0" value="0">
+                    <button onclick="convertPrimaryScore()">Перевести</button>
+                    <p>Предварительная оценка: <strong id="converted-grade">--</strong></p>
+                </div>
+            </div>
+        </section>
+
+        <section id="support">
+            <h2>Поддержка и Помощь</h2>
+            
+            <div class="section-content">
+                <h3>1. Советы и мотивация</h3>
+                <ul>
+                    <li><strong>Как справиться со стрессом:</strong> Попробуйте техники глубокого дыхания: сделайте медленный вдох через нос (счет до 4), задержите дыхание (счет до 4), медленный выдох через рот (счет до 6). Повторите несколько раз.</li>
+                    <li><strong>Эффективное планирование:</strong> Составьте расписание подготовки на неделю, разбивая большие темы на маленькие задачи. Используйте технику Pomodoro: 25 минут работы, 5 минут отдыха.</li>
+                    <li><strong>Верь в себя:</strong> Помни, что каждый, кто успешно сдал ОГЭ, когда-то только начинал готовиться. Ты можешь больше, чем думаешь!</li>
+                    <li><strong>ИИ-совет:</strong> "Каждый шаг на пути к знаниям — это твой личный успех. Систематическая подготовка и вера в свои силы — ключ к достижению цели!"</li>
+                </ul>
+            </div>
+
+            <div class="section-content">
+                <h3>2. FAQ (Часто задаваемые вопросы)</h3>
+                <div class="faq-item">
+                    <h4>Q: Когда будут известны результаты ОГЭ?</h4>
+                    <p>A: Результаты обычно становятся известны через 10-14 дней после сдачи экзамена. Следите за объявлениями на официальных сайтах.</p>
+                </div>
+                <div class="faq-item">
+                    <h4>Q: Что делать, если не сдал ОГЭ?</h4>
+                    <p>A: Не отчаивайся! Предусмотрены резервные дни для сдачи экзаменов, а также осенние сроки пересдачи.</p>
+                </div>
+                <div class="faq-item">
+                    <h4>Q: Что можно брать с собой на ОГЭ?</h4>
+                    <p>A: Разрешенные предметы зависят от экзамена (например, линейка на математике, черные гелевые ручки). Запрещено проносить мобильные телефоны, калькуляторы (кроме разрешенных), шпаргалки. Уточняйте список на сайте ФИПИ.</p>
+                </div>
+                <div class="faq-item">
+                    <h4>Q: Сколько длится каждый экзамен?</h4>
+                    <p>A: Продолжительность варьируется: например, ОГЭ по математике длится 3 часа 55 минут, по русскому языку — 3 часа 55 минут, по иностранному языку (письменная часть) — 2 часа.</p>
+                </div>
+                <!-- Добавьте больше вопросов -->
+            </div>
+
+            <div class="section-content">
+                <h3>3. Полезные ссылки на официальные ресурсы</h3>
+                <ul>
+                    <li><a href="https://fipi.ru/" target="_blank">Федеральный институт педагогических измерений (ФИПИ)</a> – все о КИМах, демоверсиях, кодификаторах.</li>
+                    <li><a href="https://obrnadzor.gov.ru/" target="_blank">Рособрнадзор</a> – информация о государственной итоговой аттестации.</li>
+                    <li><a href="https://edu.gov.ru/" target="_blank">Министерство просвещения Российской Федерации</a></li>
+                    <!-- Добавьте ссылку на сайт образования вашего региона -->
+                    <li><a href="#" target="_blank">Сайт приемной кампании в колледжи вашего региона</a> (если есть)</li>
+                </ul>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Твой Путь: ОГЭ и Поступление. Создано с помощью ИИ-технологий.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
